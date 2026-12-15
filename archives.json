@@ -1,0 +1,19 @@
+{
+  "site": "warp.jzxnet.top",
+  "note": "档案清单。每份档案一条：slug 是网址里的名字，file 是 archives/ 下的文件名，storage 为 embedded（小文件，随 Worker 发布）或 release（大文件，放在 GitHub Release）。",
+  "releaseRepo": "jz-xbian/warp-nine-archive",
+  "releaseTag": "archives",
+  "archives": [
+    {
+      "no": 1,
+      "slug": "xiao-jiu-shi-pin-yu-zong-jie",
+      "file": "xiao-jiu-shi-pin-yu-zong-jie.html",
+      "title": "小九档案 · 视频与总结",
+      "date": "2026-12-15",
+      "storage": "release",
+      "asset": "xiao-jiu-shi-pin-yu-zong-jie.html",
+      "size": 95256597,
+      "sha256": "b4362aef74d3927f7723dfc57dfb1198a1ec64846dcbfa46f1aeedad6ec41437"
+    }
+  ]
+}
