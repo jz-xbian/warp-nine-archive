@@ -63,8 +63,7 @@ if git diff --cached --quiet; then
   echo "没有变化，不用提交。"
   exit 0
 fi
-git -c user.name='JaredZZZ' -c user.email='346107787+jz-xbian@users.noreply.github.com' \
-  commit -q -m "Update Warp Nine archives"
+git commit -q -m "Update Warp Nine archives"
 git push -q origin main
 git log -1 --format='提交 %h %an <%ae> %s'
 echo "已推送。大约 1 分钟后 https://warp.jzxnet.top/ 会显示新目录。"
