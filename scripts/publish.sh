@@ -3,7 +3,7 @@
 #   /workspace/sites/warp-nine/scripts/publish.sh 新档案.html [更多.html ...]
 # 也可以不带参数：只把 inbox/ 里的 .html 收进去并重新生成目录。
 # 做的事：检查文件 -> 复制到仓库 /workspace/warp-nine/repo/archives/ -> 自动生成 archives.json 和卡片封面
-#        -> 以 jz-xbian 提交并推送。Worker 直接从仓库读取，不用重新部署。
+#        -> 拆出内嵌视频/封面到 media/ -> 以 jz-xbian 提交并推送。Worker 直接从仓库读取，不用重新部署。
 set -euo pipefail
 
 SITE=/workspace/sites/warp-nine
@@ -57,6 +57,10 @@ if [ ${#inputs[@]} -gt 0 ]; then
 fi
 
 python3 "$SITE/scripts/build-index.py" "$REPO"
+
+# 把档案里 base64 内嵌的视频和封面拆成单独文件 media/<档案>/…，HTML 里改成 /media/… 引用，
+# 这样档案页面只有几十 KB，视频按需加载（支持拖动）。拆之前的 HTML 备份在 /workspace/warp-nine/originals/。
+python3 "$SITE/scripts/extract-media.py" "$REPO"
 
 git add -A
 if git diff --cached --quiet; then
