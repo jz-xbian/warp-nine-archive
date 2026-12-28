@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="2026-12-28 收到的两段场地骑乘视频：一段 2 分 11 秒的场地骑乘，一段 40 秒、画面里有跨越障碍。" />
+    <link rel="icon" href="data:," />
+    <title>小九档案 · 场地骑乘</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f4f1ea;
+        --surface: #fffdf8;
+        --ink: #23201a;
+        --muted: #6d665a;
+        --line: #ddd5c6;
+        --green: #1e3a2f;
+        --green-soft: #e7ede8;
+        --chestnut: #9a5a2e;
+        --chestnut-soft: #f3e7da;
+        --gold: #b98a3c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #161a17;
+          --surface: #1f2420;
+          --ink: #ece7db;
+          --muted: #a79f8f;
+          --line: #353b35;
+          --green: #9fc3ae;
+          --green-soft: #24312a;
+          --chestnut: #d29a66;
+          --chestnut-soft: #33291e;
+          --gold: #cfa55e;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        line-height: 1.75;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px 72px; }
+
+      /* ---------- 头部 ---------- */
+      header {
+        background: var(--green);
+        color: #f2eee2;
+        margin: 0 -20px 0;
+        padding: 44px 20px 36px;
+      }
+      @media (prefers-color-scheme: dark) { header { background: #10160f; } }
+      .header-inner { max-width: 1040px; margin: 0 auto; }
+      .kicker {
+        font-size: 13px; letter-spacing: .35em; color: #c9b98a;
+        margin: 0 0 10px; font-weight: 500;
+      }
+      h1 {
+        font-family: "Noto Serif SC", "Songti SC", serif;
+        font-size: clamp(32px, 6vw, 52px);
+        font-weight: 900; line-height: 1.2; margin: 0 0 12px;
+      }
+      .subtitle { margin: 0; color: #d8d2bf; font-size: 15px; max-width: 640px; }
+      .subtitle b { color: #f2eee2; font-weight: 700; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+      .meta-chip {
+        border: 1px solid rgba(242,238,226,.35); border-radius: 999px;
+        padding: 3px 14px; font-size: 13px; color: #e8e2d0;
+      }
+
+      /* ---------- 章节 ---------- */
+      section { margin-top: 52px; }
+      h2 {
+        font-family: "Noto Serif SC", "Songti SC", serif;
+        font-size: clamp(22px, 4vw, 30px); font-weight: 700;
+        margin: 0 0 6px; line-height: 1.35;
+      }
+      .section-lead { color: var(--muted); margin: 0 0 24px; font-size: 15px; max-width: 720px; }
+      .rule { width: 44px; height: 3px; background: var(--gold); border-radius: 2px; margin-bottom: 16px; }
+
+      /* ---------- 重点总结 ---------- */
+      .takeaways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .takeaway {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 14px; padding: 22px 22px 18px;
+      }
+      .takeaway .tag {
+        display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .12em;
+        color: var(--green); background: var(--green-soft);
+        border-radius: 999px; padding: 2px 12px; margin-bottom: 12px;
+      }
+      .takeaway.warn .tag { color: var(--chestnut); background: var(--chestnut-soft); }
+      .takeaway h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.45; }
+      .takeaway p { margin: 0; font-size: 14.5px; color: var(--muted); }
+      .takeaway p b { color: var(--ink); }
+
+      /* ---------- 视频卡片 ---------- */
+      .videos { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; overflow: hidden;
+        display: flex; flex-direction: column;
+      }
+      .card.featured { grid-column: 1 / -1; border-color: var(--gold); border-width: 1.5px; }
+      .card video {
+        width: 100%; aspect-ratio: 16 / 9; display: block;
+        background: #0c0f0d; object-fit: cover;
+      }
+      .card-body { padding: 18px 20px 20px; }
+      .card-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 6px; }
+      .card-head h3 { margin: 0; font-size: 18px; line-height: 1.4; }
+      .num {
+        font-family: "Noto Serif SC", serif; font-weight: 900; color: var(--gold);
+        font-size: 20px;
+      }
+      .badge {
+        font-size: 12px; font-weight: 700; letter-spacing: .08em;
+        color: #fff; background: var(--chestnut);
+        border-radius: 999px; padding: 2px 11px; white-space: nowrap;
+      }
+      .dur { margin-left: auto; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .card-body p { margin: 0; font-size: 14.5px; color: var(--muted); }
+      .card-body p b { color: var(--ink); }
+      .said {
+        margin-top: 12px; padding: 12px 14px;
+        background: var(--green-soft); border-radius: 10px;
+        font-size: 14px;
+      }
+      .said .said-label { font-weight: 700; color: var(--green); margin-right: 6px; }
+      .note { font-size: 13.5px; color: var(--muted); margin-top: 18px; }
+
+      /* ---------- 受衔分析 ---------- */
+      .reasons { display: grid; gap: 0; border-top: 1px solid var(--line); }
+      .reason {
+        display: grid; grid-template-columns: 56px 1fr; gap: 18px;
+        padding: 22px 4px; border-bottom: 1px solid var(--line);
+      }
+      .reason .no {
+        font-family: "Noto Serif SC", serif; font-size: 30px; font-weight: 900;
+        color: var(--gold); line-height: 1.1;
+      }
+      .reason h3 { margin: 2px 0 6px; font-size: 17px; }
+      .reason p { margin: 0; color: var(--muted); font-size: 15px; max-width: 760px; }
+      .reason p b { color: var(--ink); }
+      .callout {
+        margin-top: 24px; background: var(--green); color: #eef0e4;
+        border-radius: 16px; padding: 26px 28px;
+      }
+      @media (prefers-color-scheme: dark) { .callout { background: #10160f; border: 1px solid var(--line); } }
+      .callout h3 {
+        font-family: "Noto Serif SC", serif; margin: 0 0 8px; font-size: 19px; color: #f2eee2;
+      }
+      .callout p { margin: 0; font-size: 15px; color: #d8dcc9; max-width: 800px; }
+      .callout p b { color: #fff; }
+
+      /* ---------- 肉瘤治疗档案 ---------- */
+      .archive-link { color: var(--chestnut); font-weight: 700; text-decoration: none; }
+      .archive-link:hover { text-decoration: underline; }
+      .archive-grid { display: grid; grid-template-columns: 330px 1fr; gap: 20px; align-items: start; }
+      .vet-card {
+        background: var(--surface); border: 1.5px solid var(--gold);
+        border-radius: 16px; overflow: hidden;
+      }
+      .vet-card video {
+        width: 100%; aspect-ratio: 9 / 16; display: block;
+        background: #0c0f0d; object-fit: cover;
+      }
+      .vet-card .card-body { padding: 16px 18px 18px; }
+      .record-card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; padding: 22px 24px 8px;
+      }
+      .record-card h3, .subhead { margin: 0 0 12px; font-size: 18px; line-height: 1.45; }
+      .subhead { margin-top: 34px; }
+      .record-card dl { margin: 0; }
+      .record-row {
+        display: grid; grid-template-columns: 104px 1fr; gap: 14px;
+        padding: 9px 0; border-top: 1px solid var(--line); font-size: 14.5px;
+      }
+      .record-row dt { color: var(--muted); font-weight: 700; }
+      .record-row dd { margin: 0; }
+      .unknown { color: var(--chestnut); font-weight: 700; }
+      .background-note { margin: 18px 0 14px; font-size: 14.5px; color: var(--muted); }
+      .background-note b { color: var(--ink); }
+
+      .timeline { margin-top: 6px; }
+      .tl-item {
+        position: relative; margin-left: 7px; padding: 0 0 24px 30px;
+        border-left: 2px solid var(--line);
+      }
+      .tl-item:last-child { padding-bottom: 6px; }
+      .tl-item::before {
+        content: ""; position: absolute; left: -8px; top: 7px;
+        width: 12px; height: 12px; border-radius: 50%;
+        background: var(--gold); border: 2px solid var(--bg);
+      }
+      .tl-item.pending::before { background: var(--bg); border-color: var(--chestnut); }
+      .tl-date { font-weight: 700; font-size: 15px; }
+      .tl-tag {
+        display: inline-block; margin-left: 8px; vertical-align: 1px;
+        font-size: 12px; font-weight: 700; letter-spacing: .06em;
+        color: var(--green); background: var(--green-soft);
+        border-radius: 999px; padding: 1px 11px;
+      }
+      .tl-item.pending .tl-tag { color: var(--chestnut); background: var(--chestnut-soft); }
+      .tl-item h4 { margin: 3px 0 5px; font-size: 16.5px; line-height: 1.45; }
+      .tl-item p { margin: 0; color: var(--muted); font-size: 14.5px; max-width: 780px; }
+      .tl-item p b { color: var(--ink); }
+
+      .transcript { border-top: 1px solid var(--line); }
+      .tr-row {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px;
+        padding: 16px 2px; border-bottom: 1px solid var(--line);
+      }
+      .tr-time {
+        display: block; font-size: 12.5px; font-weight: 700; color: var(--gold);
+        font-variant-numeric: tabular-nums; margin-bottom: 4px;
+      }
+      .tr-en { margin: 0; font-size: 14.5px; }
+      .tr-zh { margin: 0; font-size: 14.5px; color: var(--muted); }
+      .tr-zh b { color: var(--ink); }
+
+      .checklist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+      .checklist li {
+        display: flex; align-items: flex-start; gap: 12px;
+        padding: 13px 2px; border-bottom: 1px solid var(--line); font-size: 15px;
+      }
+      .checklist .box {
+        flex: none; width: 16px; height: 16px; margin-top: 6px;
+        border: 2px solid var(--chestnut); border-radius: 4px;
+      }
+      .checklist .pending-tag {
+        margin-left: auto; flex: none; font-size: 12px; font-weight: 700;
+        color: var(--chestnut); background: var(--chestnut-soft);
+        border-radius: 999px; padding: 1px 11px; white-space: nowrap;
+      }
+
+      /* ---------- 结尾 ---------- */
+      .closing {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; padding: 28px;
+      }
+      .closing p { margin: 0 0 12px; font-size: 15.5px; max-width: 800px; }
+      .closing p:last-child { margin-bottom: 0; }
+      footer { margin-top: 48px; color: var(--muted); font-size: 13px; text-align: center; }
+
+      @media (max-width: 760px) {
+        .takeaways { grid-template-columns: 1fr; }
+        .videos { grid-template-columns: 1fr; }
+        .reason { grid-template-columns: 40px 1fr; gap: 12px; }
+        .reason .no { font-size: 24px; }
+        header { padding: 34px 20px 28px; }
+        section { margin-top: 40px; }
+        .archive-grid { grid-template-columns: 1fr; }
+        .vet-card { max-width: 360px; width: 100%; margin: 0 auto; }
+        .record-row { grid-template-columns: 88px 1fr; gap: 10px; }
+        .tr-row { grid-template-columns: 1fr; gap: 6px; }
+        .checklist li { flex-wrap: wrap; }
+        .checklist .pending-tag { margin-left: 28px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="header-inner">
+          <p class="kicker">WARP NINE · 曲速九级</p>
+          <h1>小九档案 · 场地骑乘</h1>
+          <p class="subtitle"><b>Haupouri Kalani NZPH</b> 的档案：2026-12-28 收到两段户外场地骑乘视频。</p>
+          <div class="meta-row">
+            <span class="meta-chip">2 段视频 · 共 2 分 51 秒</span>
+            <span class="meta-chip">场地骑乘</span>
+            <span class="meta-chip">2026-12-28 收到</span>
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <div class="rule"></div>
+        <h2>两段视频</h2>
+        <p class="section-lead">按收到顺序编号。点开直接播放；播放新的一段时，上一段会自动暂停。</p>
+        <div class="videos">
+          <article class="card">
+            <video controls preload="none" playsinline poster="/media/xiao-jiu-2026-12-28/f2a467fe3ccfafd6.jpg" src="/media/xiao-jiu-2026-12-28/9b59c3b9b8c45b84.mp4"></video>
+            <div class="card-body">
+              <div class="card-head"><span class="num">1</span><h3>场地骑乘</h3><span class="dur">2:11</span></div>
+              <p>户外沙地场地里的骑乘。场内摆着障碍架，骑手骑着棕色马在场内走。</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <video controls preload="none" playsinline poster="/media/xiao-jiu-2026-12-28/65d1ff23507f9742.jpg" src="/media/xiao-jiu-2026-12-28/9bac18e3802aa681.mp4"></video>
+            <div class="card-body">
+              <div class="card-head"><span class="num">2</span><h3>场地骑乘 · 跨越障碍</h3><span class="dur">0:40</span></div>
+              <p>同一类户外场地。画面里有骑手骑着棕色马跨越障碍。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer>小九档案 · Warp Nine / Haupouri Kalani NZPH · 场地骑乘视频 2026-12-28 收到</footer>
+    </div>
+
+    <script>
+      var videos = document.querySelectorAll("video");
+      videos.forEach(function (v) {
+        v.addEventListener("play", function () {
+          videos.forEach(function (other) {
+            if (other !== v && !other.paused) other.pause();
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
