@@ -1,0 +1,88 @@
+JZX Industry Proprietary Software License (v1.0)
+JZX Industry 私有软件与技术资产许可协议（v1.0）
+
+Copyright (c) 2026-2027 JZX Industry.
+Affiliated with JZX Industry | Built by ABYSS Technology.
+All Rights Reserved.
+
+========================================================================
+1. Scope of Application / 适用范围
+========================================================================
+This license applies to all original software, source code, scripts,
+compiled binaries, web applications, configuration templates, tools,
+documentation, and related digital works ("the Software") developed,
+maintained, or distributed by JZX Industry and its technical division,
+ABYSS Technology.
+
+本协议适用于由 JZX Industry 及其旗下技术部门 ABYSS Technology 研发、
+维护或发布的全部原创软件、源代码、脚本、可执行程序、网页应用、配置模板、
+工具集、文档及相关数字资产（以下统称“本软件”）。
+
+========================================================================
+2. Ownership & Intellectual Property / 知识产权归属
+========================================================================
+All title, ownership rights, and intellectual property rights in and to
+the Software remain exclusively with JZX Industry. This license grants
+only a limited right of use and does not transfer any ownership or
+copyright interest.
+
+本软件的全部所有权及知识产权均归 JZX Industry 独家所有。本协议仅授予
+有限的使用权限，不构成任何所有权或著作权的转让。
+
+========================================================================
+3. Permitted Use / 授权范围
+========================================================================
+The Software is proprietary to JZX Industry. Access and execution are
+permitted solely for JZX Industry and explicitly authorized individuals
+for personal, research, or internal operational use within the scope of
+authorization.
+
+本软件为 JZX Industry 私有技术资产，仅授权 JZX Industry 及经明确许可的
+人员在授权范围内用于个人、研究或内部运行使用。
+
+========================================================================
+4. Restrictions / 使用限制
+========================================================================
+Without prior written authorization from JZX Industry, you may NOT:
+- Copy, redistribute, republish, mirror, or upload the Software, in
+  whole or in part, to any public or private platform;
+- Use the Software for commercial purposes, resale, leasing, or
+  integration into third-party products or distributions;
+- Reverse engineer, decompile, or create derivative works for external
+  distribution;
+- Remove, obscure, or alter any JZX Industry / ABYSS Technology
+  copyright notices, trademarks, identifiers, or attribution lines.
+
+未经 JZX Industry 事先书面授权，禁止任何个人或组织：
+- 以任何形式公开或私下复制、二次分发、镜像、转载或上传本软件的全部或部分
+  内容；
+- 将本软件用于商业用途、转售、出租，或打包整合至任何第三方产品及发行版；
+- 对本软件进行逆向工程、反编译，或制作衍生版本对外分发；
+- 删除、遮挡或篡改其中的 JZX Industry / ABYSS Technology 版权声明、标识
+  及署名信息。
+
+========================================================================
+5. Third-Party Components / 第三方组件说明
+========================================================================
+Where the Software bundles, invokes, or interfaces with third-party
+open-source software, runtimes, libraries, or datasets, those components
+are excluded from this proprietary license and remain governed by their
+respective upstream licenses as included alongside the distribution.
+
+若本软件内置、调用或配合使用第三方开源软件、运行时、依赖库或数据集，该等
+第三方组件不受本私有协议约束，继续遵循随附或原项目指定的各自开源许可证。
+
+========================================================================
+6. Disclaimer & Limitation of Liability / 免责声明
+========================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL
+JZX INDUSTRY OR ABYSS TECHNOLOGY BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY
+TO USE THE SOFTWARE.
+
+本软件按“现状”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定
+用途适用性或不侵权担保）。在任何情况下，JZX Industry 及 ABYSS Technology
+均不对因使用或无法使用本软件所导致的任何直接、间接、附带或后果性损失承担
+责任。
