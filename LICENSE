@@ -1,7 +1,7 @@
-JZX Industry Proprietary Software License (v1.0)
-JZX Industry 私有软件与技术资产许可协议（v1.0）
+JZX Industry Proprietary Software License (v1.1)
+JZX Industry 私有软件与技术资产许可协议（v1.1）
 
-Copyright (c) 2026-2027 JZX Industry.
+Copyright (c) 2026-2027 JZX Industry (JZX).
 Affiliated with JZX Industry | Built by ABYSS Technology.
 All Rights Reserved.
 
@@ -11,55 +11,74 @@ All Rights Reserved.
 This license applies to all original software, source code, scripts,
 compiled binaries, web applications, configuration templates, tools,
 documentation, and related digital works ("the Software") developed,
-maintained, or distributed by JZX Industry and its technical division,
-ABYSS Technology.
+maintained, or distributed under the names JZX Industry or its technical
+division, ABYSS Technology.
 
-本协议适用于由 JZX Industry 及其旗下技术部门 ABYSS Technology 研发、
-维护或发布的全部原创软件、源代码、脚本、可执行程序、网页应用、配置模板、
-工具集、文档及相关数字资产（以下统称“本软件”）。
+本协议适用于以 JZX Industry 及其旗下技术部门 ABYSS Technology 名义
+研发、维护或发布的全部原创软件、源代码、脚本、可执行程序、网页应用、
+配置模板、工具集、文档及相关数字资产（以下统称“本软件”）。
 
 ========================================================================
-2. Ownership & Intellectual Property / 知识产权归属
+2. Ownership & Legal Rights / 知识产权与权利归属
 ========================================================================
-All title, ownership rights, and intellectual property rights in and to
-the Software remain exclusively with JZX Industry. This license grants
-only a limited right of use and does not transfer any ownership or
-copyright interest.
+"JZX Industry" and "ABYSS Technology" are project and technical
+designations held by the copyright holder, JZX ("Licensor"). All title,
+ownership rights, and intellectual property rights in and to the
+Software remain exclusively with JZX or its designated legal entity.
+This license grants only a limited, revocable right of use and does not
+transfer any ownership or copyright interest.
 
-本软件的全部所有权及知识产权均归 JZX Industry 独家所有。本协议仅授予
-有限的使用权限，不构成任何所有权或著作权的转让。
+“JZX Industry”与“ABYSS Technology”均为著作权人 JZX（“许可方”）所持
+有的项目及技术标识。本软件的全部所有权及知识产权均独家归属于 JZX 或
+其指定主体。本协议仅授予有限且可撤销的使用权限，不构成任何所有权或著
+作权的转让。
 
 ========================================================================
 3. Permitted Use / 授权范围
 ========================================================================
-The Software is proprietary to JZX Industry. Access and execution are
-permitted solely for JZX Industry and explicitly authorized individuals
-for personal, research, or internal operational use within the scope of
-authorization.
+The Software is proprietary to the Licensor. Access, installation, and
+execution are permitted solely for the Licensor and explicitly
+authorized individuals for personal, research, or internal operational
+use within the scope of authorization. Authorized users may make copies
+only to the extent strictly necessary for normal installation,
+execution, and personal backup.
 
-本软件为 JZX Industry 私有技术资产，仅授权 JZX Industry 及经明确许可的
-人员在授权范围内用于个人、研究或内部运行使用。
+本软件为许可方私有技术资产，仅授权许可方及经明确许可的人员在授权范围
+内用于个人、研究或内部运行使用。授权用户仅可在正常安装、运行及个人备
+份所必需的范围内产生副本。
 
 ========================================================================
 4. Restrictions / 使用限制
 ========================================================================
-Without prior written authorization from JZX Industry, you may NOT:
-- Copy, redistribute, republish, mirror, or upload the Software, in
-  whole or in part, to any public or private platform;
+Without prior written authorization from the Licensor, you may NOT:
+- Copy (except as strictly necessary for authorized installation,
+  execution, and personal backup), redistribute, republish, mirror, or
+  upload the Software, in whole or in part, to any public or private
+  platform;
+- Deploy, host, or make the Software available as an online service,
+  network service, API, or SaaS offering for third parties;
+- Use the Software, in whole or in part, to train, fine-tune, evaluate,
+  or build datasets for artificial intelligence or machine learning
+  models;
 - Use the Software for commercial purposes, resale, leasing, or
   integration into third-party products or distributions;
 - Reverse engineer, decompile, or create derivative works for external
   distribution;
-- Remove, obscure, or alter any JZX Industry / ABYSS Technology
+- Remove, obscure, or alter any JZX, JZX Industry, or ABYSS Technology
   copyright notices, trademarks, identifiers, or attribution lines.
 
-未经 JZX Industry 事先书面授权，禁止任何个人或组织：
-- 以任何形式公开或私下复制、二次分发、镜像、转载或上传本软件的全部或部分
-  内容；
-- 将本软件用于商业用途、转售、出租，或打包整合至任何第三方产品及发行版；
+未经许可方事先书面授权，禁止任何个人或组织：
+- 除授权用户正常安装、运行及个人备份所必需外，以任何形式公开或私下复
+  制、二次分发、镜像、转载或上传本软件的全部或部分内容；
+- 将本软件部署、托管或作为在线服务、网络服务、API 或 SaaS 平台向任何
+  第三方提供；
+- 将本软件的全部或部分用于人工智能或机器学习模型的训练、微调、评测或
+  数据集构建；
+- 将本软件用于商业用途、转售、出租，或打包整合至任何第三方产品及发行
+  版；
 - 对本软件进行逆向工程、反编译，或制作衍生版本对外分发；
-- 删除、遮挡或篡改其中的 JZX Industry / ABYSS Technology 版权声明、标识
-  及署名信息。
+- 删除、遮挡或篡改其中的 JZX、JZX Industry 或 ABYSS Technology 版权声
+  明、标识及署名信息。
 
 ========================================================================
 5. Third-Party Components / 第三方组件说明
@@ -69,20 +88,60 @@ open-source software, runtimes, libraries, or datasets, those components
 are excluded from this proprietary license and remain governed by their
 respective upstream licenses as included alongside the distribution.
 
-若本软件内置、调用或配合使用第三方开源软件、运行时、依赖库或数据集，该等
-第三方组件不受本私有协议约束，继续遵循随附或原项目指定的各自开源许可证。
+若本软件内置、调用或配合使用第三方开源软件、运行时、依赖库或数据集，
+该等第三方组件不受本私有协议约束，继续遵循随附或原项目指定的各自开源
+许可证。
 
 ========================================================================
-6. Disclaimer & Limitation of Liability / 免责声明
+6. Termination / 协议终止
+========================================================================
+Any rights granted under this license terminate automatically and
+immediately without notice if you breach any of its terms. Upon
+termination, you must immediately cease all use of the Software and
+permanently delete or destroy all copies, backups, and derivatives in
+your possession or control.
+
+若您违反本协议的任何条款，本协议授予的全部权限将自动且立即终止，无需
+另行通知。权限终止后，您必须立即停止使用本软件，并永久删除或销毁您所
+持有或控制的全部副本、备份及衍生文件。
+
+========================================================================
+7. Disclaimer & Limitation of Liability / 免责声明
 ========================================================================
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL
-JZX INDUSTRY OR ABYSS TECHNOLOGY BE LIABLE FOR ANY DIRECT, INDIRECT,
-INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY
-TO USE THE SOFTWARE.
+THE LICENSOR, JZX INDUSTRY, OR ABYSS TECHNOLOGY BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE
+USE OR INABILITY TO USE THE SOFTWARE, TO THE MAXIMUM EXTENT PERMITTED BY
+APPLICABLE LAW.
 
-本软件按“现状”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定
-用途适用性或不侵权担保）。在任何情况下，JZX Industry 及 ABYSS Technology
-均不对因使用或无法使用本软件所导致的任何直接、间接、附带或后果性损失承担
-责任。
+本软件按“现状”提供，不附带任何明示或暗示的担保（包括但不限于适销性、
+特定用途适用性或不侵权担保）。在适用法律允许的最大范围内，许可方、
+JZX Industry 及 ABYSS Technology 均不对因使用或无法使用本软件所导致
+的任何直接、间接、附带或后果性损失承担责任。
+
+========================================================================
+8. Severability, Governing Law & Language / 可分割性、适用法律与语言
+========================================================================
+If any provision of this license is held to be invalid or unenforceable,
+that provision shall be enforced to the maximum extent permissible and
+the remaining provisions shall remain in full force and effect.
+
+This license shall be governed by and construed in accordance with the
+laws of the Licensor's jurisdiction, without regard to conflict-of-law
+principles. Any dispute arising out of or relating to this license shall
+be subject to the competent courts of that jurisdiction.
+
+This license is written in both English and Chinese. In the event of any
+discrepancy or conflict between the two versions, the English version
+shall prevail.
+
+若本协议中任何条款被认定为无效或不可执行，该条款应在法律允许的最大范
+围内予以执行，且其余条款继续保持完全有效。
+
+本协议适用许可方所在地法律并按其解释（不适用冲突法原则），因本协议产
+生的或与本协议相关的任何争议，均提交该地区有管辖权的法院处理。
+
+本协议以中英文双语书就。如中英文版本存在任何不一致或冲突，以英文版为
+准。
